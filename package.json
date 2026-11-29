@@ -41,7 +41,7 @@
     "@markuplint/vue-spec": "^4.5.23",
     "@rushstack/eslint-patch": "^1.16.1",
     "@tailwindcss/vite": "^4.1.14",
-    "@tsconfig/node24": "^24.0.4",
+    "@tsconfig/node26": "^26.0.0",
     "@types/jsdom": "^28.0.0",
     "@types/node": "^25.3.0",
     "@typescript-eslint/parser": "^8.56.1",
